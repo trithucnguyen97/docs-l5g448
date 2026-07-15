@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resources-5wjoc1.maidesk.cloud/sitemap.xml
